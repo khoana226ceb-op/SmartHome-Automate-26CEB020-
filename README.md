@@ -183,7 +183,7 @@ Trong tương lai, dự án có thể được mở rộng thêm một số ch�
 - Quản lý và điều khiển thiết bị:
 <img width="1366" height="720" alt="image" src="https://github.com/user-attachments/assets/b69f87d9-0658-4fc3-b5a9-de672b849c89" />
 - Lịch sử hoạt động:
-<img width="1366" height="720" alt="image" src="https://github.com/user-attachments/assets/edebc9fa-56c2-4d39-92a0-dd8f39290397" />
+<img width="1366" height="720" alt="image" src="https://github.com/user-attachments/assets/f85b2612-eb3b-48dd-8a5b-7492034c263b" />
 - Quản lý phòng:
 <img width="1366" height="720" alt="image" src="https://github.com/user-attachments/assets/b790ec2c-ceb2-4b1b-8f3f-ab67a33db8e1" />
 
